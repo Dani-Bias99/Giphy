@@ -1,0 +1,54 @@
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+}
+
+h1 {
+  text-align: center;
+}
+
+.gify-display {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgb(255, 101, 191);
+  border-radius: 5px;
+  margin-top: 1em;
+  padding: 1em;
+}
+
+.row, .submit-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 1em;
+  border-radius: 5px;
+  margin-top: 1em;
+}
+
+.row > img {
+  border-radius: 10px;
+}
+
+input {
+  height: 2em;
+  border-radius: 4px;
+}
+
+button {
+  background-color: rgb(126, 50, 141);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 1em 2em;
+}
+
+button:active {
+  background-color: rgb(248, 166, 217);
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: rgb(245, 121, 245);
+}
